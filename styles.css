@@ -745,3 +745,185 @@ input:focus-visible {
 }
 }
 
+/* ========================================
+   HOPELUST — EDITORIAL LAYOUT
+======================================== */
+
+/* Collection navigation */
+
+.collection-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+    background: var(--sea-glass);
+    padding: 20px 24px;
+    margin-bottom: 40px;
+}
+
+.collection-card {
+    display: inline-flex;
+    min-height: 0;
+    padding: 10px 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    text-align: left;
+}
+
+.collection-card h3 {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    margin: 0;
+    color: var(--link);
+}
+
+.collection-card p {
+    display: none;
+}
+
+.collection-card:hover {
+    background: transparent;
+    border-color: transparent;
+}
+
+.collection-card:hover h3 {
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.collection-card[aria-pressed="true"],
+.collection-card.active {
+    background: transparent;
+    border: none;
+}
+
+.collection-card[aria-pressed="true"] h3,
+.collection-card.active h3 {
+    color: var(--dark-teal);
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
+/* Vertical story listings */
+
+#grid,
+#evergreen-grid {
+    display: block;
+    width: 100%;
+}
+
+#grid .story,
+#evergreen-grid .story,
+#grid .story:first-child {
+    display: block;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid var(--divider);
+    border-radius: 0;
+    min-height: 0;
+    padding: 32px 0;
+    margin: 0;
+}
+
+/* Editorial headlines */
+
+#grid .story h3,
+#evergreen-grid .story h3,
+#grid .story:first-child h3 {
+    font-family: Georgia, serif;
+    font-weight: normal;
+    font-size: clamp(25px, 3.5vw, 34px);
+    line-height: 1.25;
+    margin: 12px 0;
+    max-width: 800px;
+}
+
+/* Category labels */
+
+.story .category {
+    font-size: 11px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--link);
+    font-weight: 600;
+}
+
+/* Publication and date */
+
+.story .meta {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+/* Story descriptions */
+
+.story p {
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 760px;
+    margin: 14px 0;
+    color: var(--muted);
+}
+
+/* Reading links */
+
+.story a {
+    display: inline-block;
+    margin-top: 4px;
+    padding-top: 0;
+    font-size: 14px;
+    color: var(--link);
+    text-decoration: underline;
+    text-underline-offset: 5px;
+}
+
+.story a:hover {
+    color: var(--dark-teal);
+}
+
+/* Section headings */
+
+.sectionhead h2 {
+    font-size: clamp(29px, 4vw, 38px);
+}
+
+.evergreen-heading {
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--divider);
+}
+
+/* Mobile editorial layout */
+
+@media (max-width: 600px) {
+
+    .collection-grid {
+        gap: 2px 18px;
+        padding: 15px 18px;
+    }
+
+    .collection-card {
+        padding: 8px 0;
+    }
+
+    .collection-card h3 {
+        font-size: 15px;
+    }
+
+    #grid .story,
+    #evergreen-grid .story,
+    #grid .story:first-child {
+        padding: 25px 0;
+    }
+
+    #grid .story h3,
+    #evergreen-grid .story h3,
+    #grid .story:first-child h3 {
+        font-size: 26px;
+    }
+
+    .story p {
+        font-size: 15px;
+        line-height: 1.7;
+    }
+}
