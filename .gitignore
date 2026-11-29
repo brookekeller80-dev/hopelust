@@ -1,0 +1,36 @@
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Private editorial data
+.hopelust/
+drafts.json
+usage.json
+rejected.json
+research_history/
+last_response.txt
+last_formatted.txt
+last_research_meta.json
+research-*.txt
+
+# Private editorial tools
+editorial_studio.py
+research_articles.py
+approve_articles.py
+editorial_guidelines.txt
+editorial/
+
+# Backups and development files
+*.bak
+*.zip
+backups/
+Hopelust-*/
+.DS_Store
+.vscode/

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1">
+
+    <meta name="description"
+          content="Discover uplifting stories of kindness, perseverance, second chances, resilience and human connection.">
+
+    <title>Hopelust — Stories of inspiration and hope</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <a class="logo" href="./">hope<span>lust.</span></a>
+
+        <span class="tag">
+            Stories of inspiration and hope
+        </span>
+    </header>
+
+    <!-- Main navigation -->
+
+    <nav class="main-nav" aria-label="Main navigation">
+        <a href="#timeless">Timeless Inspiration</a>
+        <a href="#stories">Everyday Goodness</a>
+        <a href="#share">Share Your Story</a>
+    </nav>
+
+    <main>
+
+        <!-- Hero section -->
+
+        <section class="hero">
+
+            <img
+                class="hero-photo"
+                id="hero-photo"
+                src="images/compassion.jpg"
+                alt="A moment of human compassion"
+                hidden
+                onload="this.hidden=false"
+                onerror="this.hidden=true">
+
+            <h1>
+                There is still so much<br>
+                good in the world.
+            </h1>
+
+            <p>
+                Real stories that remind us of the beauty
+                of being human.
+            </p>
+
+            <a class="cta" href="#timeless">
+                Explore stories ↓
+            </a>
+
+        </section>
+
+        <!-- Timeless inspiration -->
+
+        <section id="timeless" class="timeless-section">
+
+            <div class="sectionhead">
+                <h2>Timeless inspiration</h2>
+            </div>
+
+            <p class="section-intro">
+                Extraordinary lives. Ordinary people.
+                Endless possibilities.
+            </p>
+
+            <div class="collection-grid">
+
+                <button class="collection-card"
+                        data-collection="It's Never Too Late">
+
+                    <h3>It's Never Too Late</h3>
+                    <p>Age is not a deadline.</p>
+
+                </button>
+
+                <button class="collection-card"
+                        data-collection="Against All Odds">
+
+                    <h3>Against All Odds</h3>
+                    <p>Possibility beyond adversity.</p>
+
+                </button>
+
+                <button class="collection-card"
+                        data-collection="The Power of Perseverance">
+
+                    <h3>The Power of Perseverance</h3>
+                    <p>Keep believing. Keep going.</p>
+
+                </button>
+
+                <button class="collection-card"
+                        data-collection="From Pain to Purpose">
+
+                    <h3>From Pain to Purpose</h3>
+                    <p>Finding meaning through life's challenges.</p>
+
+                </button>
+
+                <button class="collection-card"
+                        data-collection="Beautiful Beginnings">
+
+                    <h3>Beautiful Beginnings</h3>
+                    <p>The courage to start over.</p>
+
+                </button>
+
+                <button class="collection-card"
+                        data-collection="The Good in Humanity">
+
+                    <h3>The Good in Humanity</h3>
+                    <p>Compassion changes lives.</p>
+
+                </button>
+
+            </div>
+
+            <div class="evergreen-heading">
+
+                <h3 id="collection-title">
+                    Explore timeless stories
+                </h3>
+
+                <button id="show-all-evergreen"
+                        class="text-button">
+                    View all
+                </button>
+
+            </div>
+
+            <div id="evergreen-status" role="status"></div>
+
+            <div id="evergreen-grid"></div>
+
+        </section>
+
+        <!-- Daily inspirational stories -->
+
+        <section id="stories">
+
+            <div class="sectionhead">
+
+                <h2>Good in the world today</h2>
+
+                <span id="updated"></span>
+
+            </div>
+
+            <p class="section-intro">
+                Fresh reminders of kindness, courage
+                and human connection.
+            </p>
+
+            <nav id="filters"
+                 aria-label="Story categories">
+            </nav>
+
+            <label class="search">
+
+                Search stories
+
+                <input
+                    id="search"
+                    type="search"
+                    placeholder="Find something uplifting…">
+
+            </label>
+
+            <div id="status" role="status"></div>
+
+            <div id="grid"></div>
+
+        </section>
+
+        <!-- Reader submissions -->
+
+        <section id="share" class="share-section">
+
+            <h2>Hope begins with a story.</h2>
+
+            <p>
+                Have you witnessed an act of kindness,
+                overcome adversity, or experienced a moment
+                that restored your faith in humanity?
+            </p>
+
+            <p>
+                Your story might be exactly what someone
+                else needs to hear today.
+            </p>
+
+            <button class="cta" disabled>
+                Share your story — Coming soon
+            </button>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <strong>hopelust.</strong>
+
+        <p>Stories of inspiration and hope.</p>
+
+        <p>
+            Curated stories. Original reporting belongs
+            to the credited publishers.
+        </p>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+
+            <a href="#timeless">Timeless Inspiration</a>
+
+            <a href="#stories">Everyday Goodness</a>
+
+            <a href="#share">Share Your Story</a>
+
+        </nav>
+
+    </footer>
+
+    <script src="app.js" defer></script>
+
+</body>
+
+</html>

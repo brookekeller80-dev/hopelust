@@ -1,0 +1,30 @@
+[
+  {
+    "name": "Good News Network",
+    "url": "https://www.goodnewsnetwork.org/feed/"
+  },
+  {
+    "name": "Reasons to be Cheerful",
+    "url": "https://reasonstobecheerful.world/feed/"
+  },
+  {
+    "name": "Late Bloomers",
+    "url": "https://news.google.com/rss/search?q=%22late+bloomer%22+OR+%22never+too+late%22&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "name": "Lifelong Dreams",
+    "url": "https://news.google.com/rss/search?q=%22lifelong+dream%22+OR+%22after+retirement%22&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "name": "Acts of Kindness",
+    "url": "https://news.google.com/rss/search?q=%22act+of+kindness%22+OR+%22helped+a+stranger%22&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "name": "Against All Odds",
+    "url": "https://news.google.com/rss/search?q=%22against+all+odds%22+OR+%22overcame+adversity%22&hl=en-US&gl=US&ceid=US:en"
+  },
+  {
+    "name": "New Beginnings",
+    "url": "https://news.google.com/rss/search?q=%22second+chance%22+OR+%22reinvented+her+life%22&hl=en-US&gl=US&ceid=US:en"
+  }
+]

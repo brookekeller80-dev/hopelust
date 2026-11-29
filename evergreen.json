@@ -1,0 +1,143 @@
+{
+  "stories": [
+    {
+      "title": "Grandma Moses: A beautiful beginning at 77",
+      "url": "https://americanart.si.edu/artist/grandma-moses-5826",
+      "source": "Smithsonian American Art Museum",
+      "date": "",
+      "category": "Never too late",
+      "collection": "It's Never Too Late",
+      "summary": "At 77, Anna Mary Robertson Moses began painting seriously after spending much of her life farming and raising a family. By 80, she had her first solo exhibition. She created more than 1,500 paintings before her death at 101. Her story reminds us that creativity has no expiration date.",
+      "score": 100,
+      "evergreen": true
+    },
+    {
+      "title": "Wilma Rudolph: From childhood polio to Olympic gold",
+      "url": "https://www.womenshistory.org/education-resources/biographies/wilma-rudolph",
+      "source": "National Women's History Museum",
+      "date": "",
+      "category": "Resilience",
+      "collection": "Against All Odds",
+      "summary": "Childhood illness left Wilma Rudolph needing a leg brace. With the support of her family, she eventually discovered her talent for athletics. In 1960, she won three Olympic gold medals, achieving a future that once seemed impossible.",
+      "score": 100,
+      "evergreen": true
+    },
+    {
+      "title": "Katherine Johnson: Refusing to let barriers define her future",
+      "url": "https://www.nasa.gov/centers-and-facilities/langley/katherine-johnson-biography/",
+      "source": "NASA",
+      "date": "",
+      "category": "Resilience",
+      "collection": "The Power of Perseverance",
+      "summary": "Katherine Johnson pursued her passion for mathematics despite racial and gender barriers. Her calculations helped make historic American space missions possible. At 97, she received the Presidential Medal of Freedom.",
+      "score": 100,
+      "evergreen": true
+    },
+    {
+      "slug": "nicholas-winton",
+      "title": "Nicholas Winton: One person can make a difference",
+      "url": "articles/nicholas-winton.html",
+      "source": "Hopelust",
+      "date": "",
+      "category": "Compassion",
+      "collection": "The Good in Humanity",
+      "summary": "A young stockbroker's extraordinary act of compassion helped save hundreds of children and reminds us of the profound difference one person can make.",
+      "score": 100,
+      "evergreen": true,
+      "internal": true,
+      "published": true,
+      "content": [
+        "Have you ever wondered whether the actions of one person could truly make a difference? When the problems of the world seem overwhelming, it can be tempting to believe that what we do as individuals matters very little.",
+        "The story of Nicholas Winton offers a remarkable reminder that our choices matter, even when we cannot see how far their impact will reach.",
+        {
+          "heading": "An unexpected change of plans",
+          "paragraphs": [
+            "In December 1938, Nicholas Winton was a 29-year-old British stockbroker preparing for a skiing holiday. An invitation from a friend changed those plans and brought him to Prague.",
+            "There, he encountered refugees displaced by Nazi persecution. Families were desperately seeking safety for their children.",
+            "Winton decided to help."
+          ]
+        },
+        {
+          "heading": "When compassion becomes action",
+          "paragraphs": [
+            "Back in England, Winton continued working at the stock exchange while dedicating his personal time to the rescue effort.",
+            "Together with other volunteers, he helped secure financial guarantees, organize transportation and find families willing to welcome refugee children into their homes.",
+            "Compassion is often described as a feeling. Yet Winton's story illustrates something deeper: compassion becomes particularly powerful when we translate it into action."
+          ]
+        },
+        {
+          "heading": "Hundreds of lives changed",
+          "paragraphs": [
+            "Before the outbreak of World War II, the rescue effort brought approximately 669 children, most of them Jewish, to Britain.",
+            "Their journeys were not without hardship. Separation from family and adjustment to unfamiliar homes carried their own difficult consequences.",
+            "The operation could not undo the horrors of persecution. But it gave hundreds of children an opportunity to survive and build lives beyond it."
+          ]
+        },
+        {
+          "heading": "A quiet legacy",
+          "paragraphs": [
+            "For decades, Winton's humanitarian work remained largely unknown to the public. In 1988, his wife discovered a scrapbook documenting the rescue effort.",
+            "Recognition eventually followed, including a knighthood in 2003.",
+            "Yet the most meaningful part of his legacy was never the recognition itself. It was the lives that continued because people had chosen to help."
+          ]
+        },
+        {
+          "heading": "The goodness we choose",
+          "paragraphs": [
+            "We may never find ourselves in circumstances like those Nicholas Winton encountered. But opportunities to care for others exist throughout our everyday lives.",
+            "Sometimes they arrive as an unexpected interruption. Sometimes they require us to change our plans, give our time or notice someone whose needs might otherwise go unseen.",
+            "We do not have to solve every problem to make a meaningful difference. We can begin with what is within our reach.",
+            "Perhaps the good in humanity is not something we simply wait to discover. Perhaps it is something we participate in creating."
+          ]
+        }
+      ],
+      "reflection": "You do not have to change the entire world to make your life meaningful. Never underestimate the difference your kindness, time and willingness to act can make in the life of another person.",
+      "references": [
+        {
+          "name": "United States Holocaust Memorial Museum — Nicholas Winton and the Rescue of Children from Czechoslovakia",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/nicholas-winton-and-the-rescue-of-children-from-czechoslovakia-1938-1939"
+        },
+        {
+          "name": "United States Holocaust Memorial Museum — In His Own Words: Rescuer Nicholas Winton",
+          "url": "https://encyclopedia.ushmm.org/content/en/article/in-his-own-words-rescuer-nicholas-winton"
+        }
+      ]
+    },
+    {
+      "subject": "Terry Fox",
+      "slug": "terry-fox-marathon-of-hope",
+      "title": "Terry Fox: The Marathon of Hope That United a Nation",
+      "summary": "Discover the inspiring journey of Terry Fox, a young Canadian who ran across the country to raise funds for cancer research, leaving a legacy of hope and determination.",
+      "collection": "The Power of Perseverance",
+      "category": "Resilience",
+      "content": [
+        "In the spring of 1980, a young Canadian named Terry Fox embarked on a journey that would captivate a nation and inspire millions worldwide. Diagnosed with osteosarcoma, a rare form of bone cancer, at the age of 18, Fox faced the amputation of his right leg. Instead of succumbing to despair, he channeled his pain into purpose, setting out to run across Canada to raise funds for cancer research. This endeavor, known as the \"Marathon of Hope,\" became a testament to human resilience and determination.",
+        {
+          "heading": "The Genesis of the Marathon of Hope",
+          "paragraphs": [
+            "Terry Fox's athletic background and his battle with cancer ignited a profound desire to make a difference. After enduring chemotherapy and the loss of his leg, he was deeply moved by the suffering of fellow cancer patients. Motivated by the need for increased funding in cancer research, Fox conceived the idea of running across Canada to raise awareness and support. On April 12, 1980, he dipped his artificial leg into the Atlantic Ocean in St. John's, Newfoundland, marking the beginning of his ambitious journey. His goal was to raise $1 for each of Canada's 24 million citizens, totaling $24 million. Despite the enormity of the task, Fox's unwavering determination propelled him forward. He averaged a marathon a day (42 km) for 143 days, running through diverse terrains and weather conditions, from the snowy landscapes of Newfoundland to the humid heat of Ontario. Along the way, he stopped in over 400 communities, sharing his story and inspiring countless individuals to join his cause. His unique running style—a limping hop due to his prosthetic leg—became a symbol of his perseverance and commitment. As he progressed, the nation took notice. Canadians from all walks of life rallied behind him, offering support, donations, and encouragement. The Marathon of Hope transcended regional and cultural boundaries, uniting the country in a shared mission. Fox's journey was not just about running; it was about igniting hope and fostering a collective spirit of resilience. His story resonated deeply, reminding people of the power of individual action and the impact one person can have on a community. Tragically, on September 1, 1980, after covering 5,373 kilometers, Fox was forced to halt his run near Thunder Bay, Ontario, when his cancer reappeared in his lungs. Despite this setback, his message endured. The Terry Fox Foundation, established in his honor, continues to fund innovative cancer research, embodying his legacy of hope and determination. Today, the Terry Fox Run is held annually in over 60 countries, raising millions for cancer research and inspiring new generations to believe in the possibility of change through collective effort. Terry Fox's story is a powerful reminder that resilience in the face of adversity can lead to profound impact, and that hope, when shared, has the power to unite and heal."
+          ]
+        }
+      ],
+      "reflection": "Terry Fox's journey underscores the profound impact of individual resilience and the collective power of hope. His Marathon of Hope not only advanced cancer research but also united a nation in a shared mission, illustrating that one person's determination can inspire widespread change. As we reflect on his legacy, we are reminded of the enduring human spirit and the transformative power of perseverance.",
+      "references": [
+        {
+          "name": "Terry Fox Foundation",
+          "url": "https://terryfox.org/terrys-story/"
+        },
+        {
+          "name": "The Guardian: Terry Fox's Impact on Canadian Nationalism",
+          "url": "https://www.theguardian.com/world/2026/sep/19/terry-fox-canadian-nationalism"
+        }
+      ],
+      "url": "articles/terry-fox-marathon-of-hope.html",
+      "source": "Hopelust",
+      "date": "",
+      "score": 100,
+      "evergreen": true,
+      "internal": true,
+      "published": true,
+      "created_at": "2026-11-28T17:52:48.841407"
+    }
+  ]
+}
